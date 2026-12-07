@@ -271,3 +271,28 @@ date,state,status,note
 2026-12-03,US-CMS,no_change,"CMS newsroom and articles list newest Nov 23 2026 (negotiated drug prices); Nov 16-20 items (CRUSH proposed rule, CY2028 MA/Part D, 2027 Part A/B premiums); no 2027 open-enrollment snapshot"
 2026-12-03,US-KFF/MFA,no_change,"KFF ACA topic page newest Dec 3 2026 (short-term limited-duration plans brief) and Nov 30 (ACA 101); no new national Marketplace enrollment figure. MFA briefs after Oct 28 (newest MFA pub_date in file): Dec 1 (MA employer-group enrollment; only individual figure is individual Medicare Advantage 30.2M, not ACA), Nov 13 (private risk enrollment; body is an image, no individual-market figure seen in text), Nov 5 (MA star ratings); no national rows appended"
 2026-12-03,US-CBO,unreachable,cbo.gov health-care page: WebFetch HTTP 403; curl HTTP 403 (no header changes)
+2026-12-07,CA,no_change,"hbex.ca.gov data-research: newest enrollment files still 2026 OE profiles (20260319), Mar 2026 active member profile (R20260729), Jun 2026 transitioner profile (R20260825_Rev2); 2027 items are rates/products/subsidy design only (QHP rates Bronze update 11.18.26); no 2027 enrollment files or counts"
+2026-12-07,CO,no_change,"Metric-and-reports page: newest dashboard October 2026 (already appended Nov 9); landing sign-up count 322,654 (Oct 2026) not loaded; newest OE report is 2026; no November dashboard or 2027 OEP figures"
+2026-12-07,CT,no_change,"Press releases page lists 3 items, newest Jul 15 2026 (2027 OEP dates Oct 23 - Jan 15); no 2027 enrollment figures"
+2026-12-07,DC,no_change,"Newest board meeting Oct 26 2026 (draft agenda, Sep 22 minutes, FY2028 budget; no enrollment report); latest Board Enrollment Report remains the 26-09-18 report, already in file"
+2026-12-07,GA,figure_not_found,Press page undated; latest enrollment figure is PY2025 (over 1.5 million); no 2026/2027 figures
+2026-12-07,ID,no_change,Newest news Sep 24 2026 (Get Ready for Open Enrollment); no enrollment figures
+2026-12-07,IL,no_change,"Newest news release-10302026 (2027 OEP begins Nov 1); only count on page is 9,300 SEP-eligible (not enrollment); no enrollment totals"
+2026-12-07,KY,no_change,"Reports page newest Governor's Metrics workbook is still November 2026 (refresh 11/30/2026, appended Dec 3); no December 2026 file; no KY file in source-data/state-marketplace"
+2026-12-07,ME,no_change,"2027 section still lists only the snapshots through Nov 14 and Nov 28 2026 (both already in file); next biweekly snapshot not yet posted"
+2026-12-07,MD,unreachable,WebFetch HTTP 403 on analytics page; curl HTTP 403 (no header changes); no MD file in source-data/state-marketplace
+2026-12-07,MA,unreachable,WebFetch HTTP 403 on weekly dashboard page; curl HTTP 403 (no header changes)
+2026-12-07,MN,no_change,"news-room and news/index.jsp pages list no items (client-side); RSS feed (curl HTTP 200) newest item Oct 19 2026 'Minnesotans Can Preview 2027 Health Plans' (no counts); no 2027 sign-up counts"
+2026-12-07,NV,no_change,Newest release Nov 24 2026 (Medicaid Express launch; no counts); no 2027 enrollment figures; end-of-OEP expected late Jan 2027
+2026-12-07,NJ,no_change,publicinfo page lists only 2026 and earlier snapshots (2026 Final Snapshot newest); no 2027openenrollmentupdate link yet
+2026-12-07,NM,no_change,Dashboards page: embedded dashboards not captured as text; links only to PY26 monthly report page (no data date or figures in text); no 2027 data
+2026-12-07,NY,unreachable,WebFetch HTTP 403 on enrollmentdata page; curl HTTP 403 (no header changes); latest known file Oct 2026 already loaded
+2026-12-07,OR,figure_not_found,OHA news-releases page renders no entries (client-side list); no Explore Health 2027 figures
+2026-12-07,PA,no_change,Newest release Nov 10 2026 (2027 OE is here); no counts in any listed release
+2026-12-07,RI,no_change,Newest release Oct 21 2026 (RIMAP/OE preview); no new figures
+2026-12-07,VT,unreachable,WebFetch HTTP 403 on info.healthconnect.vermont.gov; curl HTTP 403 (no header changes)
+2026-12-07,VA,figure_not_found,"Landing has OEP dates (Nov 1 2026 - Jan 29 2027) and a 200,000 Virginia Premium Savings eligibility estimate only (not enrollment); no enrollment figures or report links"
+2026-12-07,WA,no_change,"Enrollment Reports & Data page: newest file is 2026 Fall enrollment report XLSX (10/15/2026), already appended Nov 12; no 2027 OE report; press-release listings render no items"
+2026-12-07,US-CMS,no_change,"CMS newsroom newest Nov 23 2026 (negotiated drug prices), Nov 17-20 items (MA CY2028 proposed rule, MAHA ELEVATE, IDR, MSSP); no 2027 open-enrollment snapshot; web search found none"
+2026-12-07,US-KFF/MFA,no_change,"KFF ACA topic page newest Dec 4 2026 (Medicaid enrollment data-sources brief) and Dec 3 (short-term plans); no new national Marketplace enrollment figure. MFA briefs after Oct 28 (newest MFA pub_date in file): Dec 1 (MA employer-group; MA figures only), Nov 13 (private risk enrollment; body is an image, no individual-market figure in text, read in full), Nov 5 (MA star ratings); no national rows appended"
+2026-12-07,US-CBO,unreachable,cbo.gov health-care page: WebFetch HTTP 403; curl HTTP 403 (no header changes)
