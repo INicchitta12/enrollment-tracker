@@ -374,3 +374,29 @@ date,state,status,note
 2026-12-17,US-KFF,no_change,"KFF ACA topic page newest dated items Dec 10 2026 (individual-market 21% brief and insurer-participation tracker, both already in file); nothing newer with national Marketplace/individual-market figures"
 2026-12-17,US-MFA,no_change,"mfa-briefs list read; all briefs after 2026-10-28 checked: Nov 5 (MA star ratings), Nov 13 (private risk enrollment; body is an image, no individual-market figure readable), Dec 1 (MA employer-group; 30.2M individual MA = Medicare), Dec 11 (private-sector ERISA year-end refresh, ~102M participants); no individual-market/Marketplace figures"
 2026-12-17,US-CBO,unreachable,cbo.gov health-care page: WebFetch HTTP 403; curl HTTP 403 (no header changes)
+2026-12-21,CA,no_change,"hbex.ca.gov data-research: newest enrollment files still 2026 OE profiles (20260319), Mar 2026 active member profile (R20260729), Jun 2026 transitioner profile (R20260825_Rev2); 2027 items are products/rates only; no 2027 enrollment counts in page text"
+2026-12-21,CO,no_change,"Metric-and-reports page: newest dashboard still November 2026 (S3 path 2026/12/14, already in file); no December dashboard or 2027 OE report; landing sign-up count 325,924 (Nov 2026) unchanged, not loaded"
+2026-12-21,CT,no_change,"Press release category page newest Dec 14 2026 (YMCA discount), Dec 7 (Dec 15 deadline), Nov 23 (enrollment fairs); no 2027 enrollment figures (only ""more than 157,000"" for last year)"
+2026-12-21,DC,no_change,"Newest board meeting Oct 26 2026 (agenda, Sep 22 minutes, budget presentation; no enrollment report); newest Board Enrollment Report is the 26-09-18 report attached to the Sep 22 meeting (already in file)"
+2026-12-21,GA,figure_not_found,Press page undated; newest items portal fully operational after security enhancements / enrollment extension; only enrollment figure is PY2025; no 2026/2027 figures
+2026-12-21,ID,no_change,News page newest item Sep 24 2026 (Get Ready for Open Enrollment); no enrollment figures
+2026-12-21,IL,no_change,Latest-news page newest releases 12/16/2026 (unauthorized access to customer information) and 12/15/2026 (platform restored); no enrollment counts
+2026-12-21,KY,no_change,Reports page newest Governor's Metrics workbook still November 2026 (already in file); no December 2026 file; no KY file in source-data/state-marketplace
+2026-12-21,ME,no_change,"Selection-snapshot page: newest image still ""CME OE27 Activity up to 12.12.png"" (through Dec 12 2026, already in file); new 12/14/26 text note that Community Health Options will not offer 2027 plans and its enrollees were re-matched on 12/11/26 - no figures"
+2026-12-21,MD,unreachable,WebFetch HTTP 403 on analytics page; curl HTTP 403 (no header changes); no MD file in source-data/state-marketplace
+2026-12-21,MA,unreachable,WebFetch HTTP 403 on weekly dashboard page; curl HTTP 403 (no header changes)
+2026-12-21,MN,no_change,"news-room page has only section links; news/index.jsp via WebFetch: 302 to a bot-validation host (not followed); curl HTTP 200 but news list not in HTML (client-side); no 2027 sign-up counts readable"
+2026-12-21,NV,no_change,"Media page: new Dec 17 2026 release (Vimo confirms unauthorized access; approximately 41,000 consumers impacted - a breach count, not enrollment; boilerplate now says OE runs Nov 1 - Jan 31); no enrollment figures; Dec 3 First30Days release already in file"
+2026-12-21,NJ,no_change,publicinfo page lists only 2026 and earlier snapshots (2026 Final Snapshot newest); no 2027openenrollmentupdate link yet
+2026-12-21,NM,no_change,"Dashboards page: embedded dashboards not captured as text, no 2027 figures; monthly-report page links only the 2026 Open Enrollment Dashboards; unscheduled-maintenance notice still shown"
+2026-12-21,NY,unreachable,WebFetch HTTP 403 on enrollmentdata page; curl HTTP 403 (no header changes); latest known file Oct 2026 already loaded
+2026-12-21,OR,figure_not_found,OHA news-releases page renders no entries (WebFetch: headings only; curl HTTP 200, no matching items); no Explore Health 2027 figures
+2026-12-21,PA,no_change,"Newest releases Dec 13 and Dec 11 2026 (cyber incident, 1/1 deadline extended to Dec 22), Dec 8 (deadline reminder); no 2027 enrollment counts"
+2026-12-21,RI,no_change,Newest release Oct 21 2026 (RIMAP/OE preview); no new figures
+2026-12-21,VT,unreachable,WebFetch HTTP 403 on info.healthconnect.vermont.gov; curl HTTP 403 (no header changes)
+2026-12-21,VA,figure_not_found,"Landing has OEP dates (Nov 1 2026 - Jan 29 2027; enroll by Dec 31 for Jan 1) and a 200,000 Virginia Premium Savings eligibility estimate only (not enrollment); no enrollment figures or report links"
+2026-12-21,WA,no_change,"Enrollment Reports & Data page: newest file still 2026 Fall enrollment report XLSX (10/15/2026, already in file); no 2027 OE report; press-release page renders no entries"
+2026-12-21,US-CMS,no_change,"CMS newsroom newest Dec 17 2026 (drug price negotiation final guidance fact sheet), Nov 20-23 items; no 2027 open-enrollment snapshot"
+2026-12-21,US-KFF,no_change,"KFF ACA topic page newest items Dec 10 2026 (individual-market 21% brief and insurer-participation tracker, both already in file), Dec 8 (Congress agenda), Dec 3-4 (STLDI, Medicaid data sources); no new national Marketplace/individual-market figures"
+2026-12-21,US-MFA,no_change,"mfa-briefs list read; all briefs after 2026-10-28 checked: Nov 5 (MA star ratings), Nov 13 (private risk enrollment; body is an image, no figure readable), Dec 1 (MA employer-group; 30.2M individual MA = Medicare), Dec 11 (private-sector ERISA year-end refresh); no individual-market/Marketplace figures"
+2026-12-21,US-CBO,unreachable,cbo.gov health-care page: WebFetch HTTP 403; curl HTTP 403 (no header changes)
