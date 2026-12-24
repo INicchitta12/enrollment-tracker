@@ -400,3 +400,29 @@ date,state,status,note
 2026-12-21,US-KFF,no_change,"KFF ACA topic page newest items Dec 10 2026 (individual-market 21% brief and insurer-participation tracker, both already in file), Dec 8 (Congress agenda), Dec 3-4 (STLDI, Medicaid data sources); no new national Marketplace/individual-market figures"
 2026-12-21,US-MFA,no_change,"mfa-briefs list read; all briefs after 2026-10-28 checked: Nov 5 (MA star ratings), Nov 13 (private risk enrollment; body is an image, no figure readable), Dec 1 (MA employer-group; 30.2M individual MA = Medicare), Dec 11 (private-sector ERISA year-end refresh); no individual-market/Marketplace figures"
 2026-12-21,US-CBO,unreachable,cbo.gov health-care page: WebFetch HTTP 403; curl HTTP 403 (no header changes)
+2026-12-24,CA,new_data,"OE dashboard PDF now at oe-dashboard-latest.pdf (old oe_dashboard.pdf URL is 404): Week 7 as of Dec 19 2026 - 1,712,000 enrolled (111,000 new; 1,601,000 renewing) and 1,939,000 for 2026 at Dec 20 2025; 4 pending rows. Earlier runs checked only the data-research landing page and missed this weekly file"
+2026-12-24,CO,new_data,"Dec 18 2026 news release: 216,712 enrolled for Jan 1 coverage as of Dec 17; 1 pending row. Dec 3 release (184,389, no as-of date, before methodology change) not loaded. Metric-and-reports page newest dashboard still November 2026"
+2026-12-24,CT,new_data,"ACASignups Dec 21 post citing the Access Health CT dashboard: 143,299 as of Dec 20 2026; 1 pending row (secondary_aggregator). Dashboard page loads but its Tableau figures do not render; press releases newest Dec 14 2026, no 2027 counts"
+2026-12-24,DC,no_change,"Newest board meeting still Oct 26 2026 (agenda, minutes, budget; no enrollment report); newest Board Enrollment Report is 26-09-18 (already in file)"
+2026-12-24,GA,figure_not_found,Press page undated; only enrollment figure is PY2025 (over 1.5 million); no 2026/2027 figures
+2026-12-24,ID,no_change,News page newest item Sep 24 2026 (Get Ready for Open Enrollment); no enrollment figures
+2026-12-24,IL,new_data,"December 2026 ILHBEAC deck (meeting Dec 14 2026): 317,853 QHP plan selections as of Dec 1 2026, 17,348 new, and 330,180 for plan year 2026 at the same point; 3 pending rows. Automatic (263,895) and active (36,610) re-enrollees not loaded (same row key). Latest-news page has no counts"
+2026-12-24,KY,no_change,Reports page newest Governor's Metrics workbook still November 2026 (already in file); no KY file in source-data/state-marketplace
+2026-12-24,ME,no_change,Selection-snapshot page newest image still through Dec 12 2026 (already in file)
+2026-12-24,MD,unreachable,"Analytics page and open-enrollment-data page: WebFetch HTTP 403; curl HTTP 403 (no header changes); no MD file in source-data/state-marketplace. 1 pending secondary_aggregator row from ACASignups citing the MHBE page: 212,639 as of Dec 20 2026"
+2026-12-24,MA,unreachable,"Weekly dashboard: WebFetch HTTP 403; curl HTTP 403 (no header changes). 1 pending secondary_aggregator row from ACASignups citing the dashboard: 302,850 as of Dec 12 2026"
+2026-12-24,MN,no_change,"News release list (REST HTML page, undated) shows no 2027 sign-up release; newest enrollment headline is for 2025 plans"
+2026-12-24,NV,no_change,"Media page newest Dec 17 2026 (incident update), Dec 14 (platform back online); Dec 3 First30Days release already in file"
+2026-12-24,NJ,no_change,publicinfo page lists only 2026 and earlier snapshots; no 2027 snapshot link yet
+2026-12-24,NM,new_data,"ACASignups posts citing the beWellnm dashboard: 80,110 as of Dec 20 2026; 78,080 QHP and 8,787 new as of Dec 14 2026; 3 pending rows (secondary_aggregator). Dashboards page loads but its embedded Data Studio report does not render"
+2026-12-24,NY,unreachable,"enrollmentdata page and Dec 8 2026 press release: WebFetch HTTP 403; curl HTTP 403 (no header changes). 2 pending secondary_aggregator rows from ACASignups reproducing the release: over 217,000 QHP (2027) and over 173,000 a year earlier"
+2026-12-24,OR,new_data,"OHA release Dec 15 2026: 91,479 plan selections as of Dec 10 2026; 1 pending row - first Explore Health figure. The news-releases landing page still renders no entries; release found via ACASignups"
+2026-12-24,PA,new_data,"pennie.com/affordability counter: 414,294 OE 2027 enrollment as of Dec 22 2026 (primary); ACASignups quoting Pennie: 396,613 as of Nov 15 2026 and 468,837 as of Nov 18 2025; 3 pending rows. Press releases newest Dec 13 2026, no counts"
+2026-12-24,RI,new_data,"HealthSource RI release Dec 17 2026: 38,203 customers presently enrolled for 2027; 1 pending row"
+2026-12-24,VT,unreachable,info.healthconnect.vermont.gov: WebFetch HTTP 403; curl HTTP 403 (no header changes)
+2026-12-24,VA,figure_not_found,"No total published. Governor release Dec 16 2026 gives only ~49,000 in plans of $10 or less (17 percent of enrollees), 140,000 helped by Virginia Premium Savings and nearly 100,000 not re-enrolling; no total computed from these"
+2026-12-24,WA,new_data,"WAHBE release Dec 15 2026: more than 260,000 signed up for health and dental in the first six weeks; 1 pending row (threshold figure). Reports page newest file still the 2026 Fall report (10/15/2026)"
+2026-12-24,US-CMS,no_change,CMS newsroom newest Dec 17 2026 (drug price negotiation fact sheet); no 2027 open-enrollment snapshot
+2026-12-24,US-KFF,no_change,"New Dec 23 2026 Quick Insight (Why ACA Signup Data Cannot Tell the Full Story) repeats figures already in file (signups -5%, effectuated -12%, individual market -21%); nothing new to load"
+2026-12-24,US-MFA,no_change,"mfa-briefs list read; all briefs after 2026-10-28 checked: Nov 5, Nov 13 (body is an image, no figure readable), Dec 1, Dec 11; no individual-market/Marketplace figures"
+2026-12-24,US-CBO,unreachable,cbo.gov health-care page: WebFetch HTTP 403; curl HTTP 403 (no header changes)
